@@ -124,6 +124,7 @@
     { "name": "Hubspot",                       "operator": "EQUAL", "value": "hubspot",                                   "source": "integration_platform", "priority": 1 },
     { "name": "IFTTT",                         "operator": "EQUAL", "value": "ifttt",                                     "source": "integration_platform", "priority": 1 },
     { "name": "IGL Dashboard",                 "operator": "EQUAL", "value": "igl-dashboard",                             "source": "integration_platform", "validated": true, "priority": 1 },
+    { "name": "JS-01",                         "operator": "EQUAL", "value": "JS-01",                                     "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Keboola",                       "operator": "EQUAL", "value": "keboola",                                   "source": "integration_platform", "priority": 1 },
     { "name": "Keklik",                        "operator": "EQUAL", "value": "keklik",                                    "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Kestra",                        "operator": "EQUAL", "value": "kestra",                                    "source": "integration_platform", "priority": 1 },
