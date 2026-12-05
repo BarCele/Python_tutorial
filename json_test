@@ -66,6 +66,7 @@
     { "name": "Hermes",             "operator": "EQUAL", "value": "hermes",                                                        "source": "meta_user_agent", "validated": true, "priority": 1, "added": "2026-11-27", "first_occurrence": "2026-05-16" },
     { "name": "Voiceflow",          "operator": "ILIKE", "value": "Voiceflow/%",                                                   "source": "meta_user_agent", "validated": false, "priority": 1 },
     { "name": "CreatorFlow",        "operator": "LIKE",  "value": "CreatorFlow/%",                                                 "source": "meta_user_agent", "validated": false, "priority": 1 },
+    { "name": "ColdFusion",         "operator": "EQUAL", "value": "ColdFusion",                                                    "source": "meta_user_agent", "validated": false, "priority": 1 },
 
     { "name": "activepieces",                  "operator": "EQUAL", "value": "active-pieces",                             "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "activepieces",                  "operator": "EQUAL", "value": "activepieces",                              "source": "integration_platform", "priority": 1 },
