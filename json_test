@@ -146,6 +146,7 @@
     { "name": "Little Town List",              "operator": "EQUAL", "value": "little-town-list",                          "source": "integration_platform", "validated": true, "priority": 1 },
     { "name": "Lively Creator Program",        "operator": "EQUAL", "value": "lively-creator-program",                    "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Local Auto Insta Cardnews",     "operator": "EQUAL", "value": "local-auto-insta-cardnews",                 "source": "integration_platform", "validated": false, "priority": 1 },
+    { "name": "Lucro Ativo App",               "operator": "EQUAL", "value": "lucro-ativo-app",                           "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Lunaverse",                     "operator": "EQUAL", "value": "lunaverse-discover",                        "source": "integration_platform", "validated": true, "priority": 1 },
     { "name": "Make",                          "operator": "EQUAL", "value": "make",                                      "source": "integration_platform", "priority": 1 },
     { "name": "Make",                          "operator": "EQUAL", "value": "make-com",                                  "source": "integration_platform", "priority": 1 },
