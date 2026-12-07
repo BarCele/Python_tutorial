@@ -67,6 +67,7 @@
     { "name": "Voiceflow",          "operator": "ILIKE", "value": "Voiceflow/%",                                                   "source": "meta_user_agent", "validated": false, "priority": 1 },
     { "name": "CreatorFlow",        "operator": "LIKE",  "value": "CreatorFlow/%",                                                 "source": "meta_user_agent", "validated": false, "priority": 1 },
     { "name": "ColdFusion",         "operator": "EQUAL", "value": "ColdFusion",                                                    "source": "meta_user_agent", "validated": false, "priority": 1 },
+    { "name": "Hermes",             "operator": "LIKE",  "value": "HermesAgent/%",                                                 "source": "meta_user_agent", "validated": false, "priority": 1 },
 
     { "name": "activepieces",                  "operator": "EQUAL", "value": "active-pieces",                             "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "activepieces",                  "operator": "EQUAL", "value": "activepieces",                              "source": "integration_platform", "priority": 1 },
@@ -198,6 +199,7 @@
     { "name": "Snapfy",                        "operator": "EQUAL", "value": "snapfy",                                    "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Snowflake",                     "operator": "EQUAL", "value": "snowflake",                                 "source": "integration_platform", "priority": 1 },
     { "name": "Soundcloud Telegram Personal",  "operator": "EQUAL", "value": "soundcloud-telegram-personal",              "source": "integration_platform", "validated": false, "priority": 1 },
+    { "name": "Spoolmark",                     "operator": "EQUAL", "value": "spoolmark",                                 "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Stairoids",                     "operator": "EQUAL", "value": "stairoids",                                 "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Strands Agents",                "operator": "EQUAL", "value": "strands",                                   "source": "integration_platform", "priority": 1 },
     { "name": "Strands Agents",                "operator": "EQUAL", "value": "strands-agents",                            "source": "integration_platform", "priority": 1 },
