@@ -94,6 +94,7 @@
     { "name": "Career Atlas",                  "operator": "EQUAL", "value": "career-atlas",                              "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Career Ops Agents",             "operator": "EQUAL", "value": "career-ops-agents",                         "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Career Workspace",              "operator": "EQUAL", "value": "career-workspace",                          "source": "integration_platform", "validated": false, "priority": 1 },
+    { "name": "Careerlaunch",                  "operator": "EQUAL", "value": "careerlaunch",                              "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Claude Code",                   "operator": "EQUAL", "value": "claude-code",                               "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Client Hunting Vps",            "operator": "EQUAL", "value": "client-hunting-vps",                        "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Codex",                         "operator": "EQUAL", "value": "codex",                                     "source": "integration_platform", "priority": 1 },
