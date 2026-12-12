@@ -177,6 +177,7 @@
     { "name": "Nira Research",                 "operator": "EQUAL", "value": "nira-research",                             "source": "integration_platform", "validated": true, "priority": 1 },
     { "name": "Nira Research",                 "operator": "EQUAL", "value": "nira-research-pilot",                       "source": "integration_platform", "validated": true, "priority": 1 },
     { "name": "Nuansa Marketing",              "operator": "EQUAL", "value": "nuansa-marketing",                          "source": "integration_platform", "validated": true, "priority": 1 },
+    { "name": "Nubo Orb Pilot",                "operator": "EQUAL", "value": "nubo-orb-pilot",                            "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "OpenClaw",                      "operator": "EQUAL", "value": "openclaw",                                  "source": "integration_platform", "priority": 1 },
     { "name": "OpenClaw",                      "operator": "EQUAL", "value": "openclaw-chief-budgeted",                   "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Optipage",                      "operator": "EQUAL", "value": "optipage",                                  "source": "integration_platform", "validated": false, "priority": 1 },
