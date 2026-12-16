@@ -112,6 +112,7 @@
     { "name": "DirectorOS",                      "operator": "EQUAL",  "value": "director-os",                                "source": "integration_platform", "validated": true, "priority": 1 },
     { "name": "Duit",                            "operator": "EQUAL",  "value": "duit",                                       "source": "integration_platform", "validated": true, "priority": 1 },
     { "name": "Enlazaeduca",                     "operator": "EQUAL",  "value": "enlazaeduca",                                "source": "integration_platform", "validated": false, "priority": 1 },
+    { "name": "Eventflip.app",                   "operator": "EQUAL",  "value": "eventflip.app",                              "source": "integration_platform", "validated": false },
     { "name": "Evp Jira Watchlist",              "operator": "EQUAL",  "value": "evp-jira-watchlist",                         "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Exalted CRM",                     "operator": "EQUAL",  "value": "exalted-crm",                                "source": "integration_platform", "validated": true, "priority": 1 },
     { "name": "Fased",                           "operator": "EQUAL",  "value": "fased",                                      "source": "integration_platform", "validated": false },
