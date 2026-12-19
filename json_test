@@ -182,6 +182,7 @@
     { "name": "Newk",                            "operator": "EQUAL",  "value": "newk",                                       "source": "integration_platform", "validated": true, "priority": 1 },
     { "name": "Nira Research",                   "operator": "EQUAL",  "value": "nira-research",                              "source": "integration_platform", "validated": true, "priority": 1 },
     { "name": "Nira Research",                   "operator": "EQUAL",  "value": "nira-research-pilot",                        "source": "integration_platform", "validated": true, "priority": 1 },
+    { "name": "Nodomira.com",                    "operator": "EQUAL",  "value": "nodomira.com",                               "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Nuansa Marketing",                "operator": "EQUAL",  "value": "nuansa-marketing",                           "source": "integration_platform", "validated": true, "priority": 1 },
     { "name": "Nubo Orb Pilot",                  "operator": "EQUAL",  "value": "nubo-orb-pilot",                             "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Ogtm",                            "operator": "EQUAL",  "value": "ogtm",                                       "source": "integration_platform", "validated": false },
