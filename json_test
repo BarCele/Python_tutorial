@@ -222,6 +222,7 @@
     { "name": "Strands Agents",                  "operator": "EQUAL",  "value": "strands",                                    "source": "integration_platform", "priority": 1 },
     { "name": "Strands Agents",                  "operator": "EQUAL",  "value": "strands-agents",                             "source": "integration_platform", "priority": 1 },
     { "name": "Strands Agents",                  "operator": "EQUAL",  "value": "strands-apify",                              "source": "integration_platform", "priority": 1 },
+    { "name": "Terabits",                        "operator": "EQUAL",  "value": "terabits",                                   "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Terapiku",                        "operator": "EQUAL",  "value": "terapiku",                                   "source": "integration_platform", "priority": 1 },
     { "name": "Th32 Local Connector",            "operator": "EQUAL",  "value": "th32-local-connector",                       "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "TikTak",                          "operator": "EQUAL",  "value": "tiktak",                                     "source": "integration_platform", "validated": true, "priority": 1 },
