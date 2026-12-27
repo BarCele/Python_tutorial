@@ -243,6 +243,7 @@
     { "name": "Windmill",                        "operator": "EQUAL",  "value": "windmill",                                   "source": "integration_platform", "priority": 1 },
     { "name": "Wirsa Os V5",                     "operator": "EQUAL",  "value": "wirsa-os-v5",                                "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Workato",                         "operator": "EQUAL",  "value": "workato",                                    "source": "integration_platform", "priority": 1 },
+    { "name": "Workbuddy",                       "operator": "EQUAL",  "value": "workbuddy",                                  "source": "integration_platform", "validated": false },
     { "name": "Zapier",                          "operator": "EQUAL",  "value": "zapier",                                     "source": "integration_platform", "priority": 1 },
     { "name": "Zhenda Catalog",                  "operator": "EQUAL",  "value": "zhenda-catalog",                             "source": "integration_platform", "validated": false, "priority": 1 },
 
