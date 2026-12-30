@@ -192,6 +192,7 @@
     { "name": "Nodomira.com",                    "operator": "EQUAL",  "value": "nodomira.com",                               "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Nuansa Marketing",                "operator": "EQUAL",  "value": "nuansa-marketing",                           "source": "integration_platform", "validated": true, "priority": 1 },
     { "name": "Nubo Orb Pilot",                  "operator": "EQUAL",  "value": "nubo-orb-pilot",                             "source": "integration_platform", "validated": false, "priority": 1 },
+    { "name": "Oganic.xyz",                      "operator": "EQUAL",  "value": "oganic.xyz",                                 "source": "integration_platform", "validated": false },
     { "name": "Ogtm",                            "operator": "EQUAL",  "value": "ogtm",                                       "source": "integration_platform", "validated": false },
     { "name": "OpenClaw",                        "operator": "EQUAL",  "value": "openclaw",                                   "source": "integration_platform", "priority": 1 },
     { "name": "OpenClaw",                        "operator": "EQUAL",  "value": "openclaw-chief-budgeted",                    "source": "integration_platform", "validated": false, "priority": 1 },
