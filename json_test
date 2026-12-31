@@ -69,6 +69,7 @@
     { "name": "ColdFusion",         "operator": "EQUAL", "value": "ColdFusion",                                                    "source": "meta_user_agent", "validated": false, "priority": 1 },
     { "name": "Hermes",             "operator": "LIKE",  "value": "HermesAgent/%",                                                 "source": "meta_user_agent", "validated": false, "priority": 1 },
     { "name": "Scriptable",         "operator": "LIKE",  "value": "ScriptableWidgetExtension%",                                    "source": "meta_user_agent", "validated": false, "priority": 1 },
+    { "name": "Google Agent",       "operator": "LIKE",  "value": "%Google-Agent%",                                                "source": "meta_user_agent", "validated": false },
 
     { "name": "activepieces",                    "operator": "EQUAL",  "value": "active-pieces",                              "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "activepieces",                    "operator": "EQUAL",  "value": "activepieces",                               "source": "integration_platform", "priority": 1 },
@@ -124,6 +125,7 @@
     { "name": "Fps Girls Liquipedia",            "operator": "EQUAL",  "value": "fps-girls-liquipedia",                       "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Furniture Retail Intelligence",   "operator": "EQUAL",  "value": "furniture-retail-intelligence",              "source": "integration_platform", "validated": true, "priority": 1 },
     { "name": "Gather Circle",                   "operator": "EQUAL",  "value": "gather-circle",                              "source": "integration_platform", "validated": false, "priority": 1 },
+    { "name": "Gema",                            "operator": "EQUAL",  "value": "gema",                                       "source": "integration_platform", "validated": false },
     { "name": "Gemini OS",                       "operator": "EQUAL",  "value": "gemini-os",                                  "source": "integration_platform", "validated": true, "priority": 1 },
     { "name": "GitHub Actions",                  "operator": "EQUAL",  "value": "github-actions",                             "source": "integration_platform", "validated": true, "priority": 1 },
     { "name": "Good To Go Atlas",                "operator": "EQUAL",  "value": "good-to-go-atlas",                           "source": "integration_platform", "validated": false, "priority": 1 },
@@ -232,6 +234,7 @@
     { "name": "Terabits",                        "operator": "EQUAL",  "value": "terabits",                                   "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Terapiku",                        "operator": "EQUAL",  "value": "terapiku",                                   "source": "integration_platform", "priority": 1 },
     { "name": "Th32 Local Connector",            "operator": "EQUAL",  "value": "th32-local-connector",                       "source": "integration_platform", "validated": false, "priority": 1 },
+    { "name": "The Scrape Lab",                  "operator": "EQUAL",  "value": "the-scrape-lab",                             "source": "integration_platform", "validated": false },
     { "name": "TikTak",                          "operator": "EQUAL",  "value": "tiktak",                                     "source": "integration_platform", "validated": true, "priority": 1 },
     { "name": "Tiktok Local Workbench",          "operator": "EQUAL",  "value": "tiktok-local-workbench",                     "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Tkselection",                     "operator": "EQUAL",  "value": "tkselection",                                "source": "integration_platform", "validated": false, "priority": 1 },
