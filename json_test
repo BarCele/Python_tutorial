@@ -76,6 +76,7 @@
     { "name": "Agentic Ai News",                 "operator": "EQUAL",  "value": "agentic-ai-news",                            "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "Airtable",                        "operator": "EQUAL",  "value": "airtable",                                   "source": "integration_platform", "priority": 1 },
     { "name": "Akaike Gtm",                      "operator": "EQUAL",  "value": "akaike-gtm",                                 "source": "integration_platform", "validated": false, "priority": 1 },
+    { "name": "Allinvideo Trend",                "operator": "EQUAL",  "value": "allinvideo-trend",                           "source": "integration_platform", "validated": false },
     { "name": "Alphonsine",                      "operator": "EQUAL",  "value": "alphonsine",                                 "source": "integration_platform", "validated": false, "priority": 1 },
     { "name": "AMS",                             "operator": "EQUAL",  "value": "ams",                                        "source": "integration_platform", "validated": true, "priority": 1 },
     { "name": "apify-ultimate-scraper",          "operator": "EQUAL",  "value": "apify-agent-skills/apify-ultimate-scraper",  "source": "integration_platform", "validated": true, "priority": 1 },
